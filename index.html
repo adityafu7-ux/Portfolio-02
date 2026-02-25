@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alok Pal | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- ADVANCED SCROLL INDICATOR -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar" id="progressBar"></div>
+    </div>
+
+    <!-- FLOATING NAVIGATION -->
+    <nav class="floating-nav">
+        <div class="nav-logo">AP.</div>
+        <ul class="nav-menu">
+            <li><a href="#home"><span>01.</span> Home</a></li>
+            <li><a href="#about"><span>02.</span> About</a></li>
+            <li><a href="#skills"><span>03.</span> Skills</a></li>
+            <li><a href="#projects"><span>04.</span> Work</a></li>
+            <li><a href="#contact"><span>05.</span> Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <span class="greeting">Hello, I'm</span>
+            <h1 class="name">Alok <span class="highlight">Pal</span></h1>
+            <h2 class="tagline">I build things for the <span class="typed-text"></span></h2>
+            <p class="hero-desc">
+                First-year Computer Science student passionate about building 
+                <span class="highlight-text">websites</span>, 
+                <span class="highlight-text">web apps</span>, 
+                and learning new technologies.
+            </p>
+            <div class="hero-btns">
+                <a href="#projects" class="btn-primary">Check My Work</a>
+                <a href="#contact" class="btn-secondary">Contact Me</a>
+            </div>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+        <div class="scroll-indicator-bottom">
+            <span>Scroll Down</span>
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title"><span>02.</span> About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Hi! My name is <span class="highlight-text">Alok</span> and I enjoy creating things that live on the internet. My interest in web development started back in 2024 when I decided to try editing custom Tumblr themes — turns out hacking together HTML & CSS is fun!</p>
+                    <p>Fast-forward to today, I've had the privilege of building various projects using <span class="tech">HTML</span>, <span class="tech">CSS</span>, and <span class="tech">JavaScript</span>.</p>
+                </div>
+                <div class="about-image">
+                    <div class="image-wrapper">
+                        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Alok" alt="Profile">
+                        <div class="image-border"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <h2 class="section-title"><span>03.</span> My Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fab fa-html5"></i>
+                    <h3>HTML5</h3>
+                    <div class="skill-level">
+                        <div class="skill-fill" data-width="95%"></div>
+                    </div>
+                    <span>95%</span>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-css3-alt"></i>
+                    <h3>CSS3</h3>
+                    <div class="skill-level">
+                        <div class="skill-fill" data-width="90%"></div>
+                    </div>
+                    <span>90%</span>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-js"></i>
+                    <h3>JavaScript</h3>
+                    <div class="skill-level">
+                        <div class="skill-fill" data-width="80%"></div>
+                    </div>
+                    <span>80%</span>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-git-alt"></i>
+                    <h3>Git</h3>
+                    <div class="skill-level">
+                        <div class="skill-fill" data-width="70%"></div>
+                    </div>
+                    <span>70%</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <h2 class="section-title"><span>04.</span> Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#"><i class="fab fa-github"></i></a>
+                                <a href="#home"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h4>Portfolio</h4>
+                        <p>A brief description of this project. It uses HTML, CSS, and JavaScript to create an amazing user experience.</p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JS</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#"><i class="fab fa-github"></i></a>
+                                <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h4>Comming soon</h4>
+                        <p>A brief description of this project. It uses HTML, CSS, and JavaScript to create an amazing user experience.</p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JS</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#"><i class="fab fa-github"></i></a>
+                                <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h4>Comming soon </h4>
+                        <p>A brief description of this project. It uses HTML, CSS, and JavaScript to create an amazing user experience.</p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title"><span>05.</span> Get In Touch</h2>
+            <p class="contact-text">I'm currently looking for new opportunities. Whether you have a question or just want to say hi, my inbox is always open!</p>
+            <a href="mailto:alok@example.com" class="btn-primary">Say Hello</a>
+            
+            <div class="contact-socials">
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Designed & Built by <span class="highlight-text">Alok Pal</span></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
